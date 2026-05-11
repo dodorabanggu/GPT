@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>웹페이지에 오신걸 환영합니다.</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="hero d-flex align-items-center justify-content-center mb-5"
+     style="background-color: #333333;">
+        <div class="container text-center">
+            <h1 class="display-4 text-light">케이뱅크 사진공유 페이지</h1>
+            <p class="lead text-light">감성 사진을 공유합니다</p>
+        </div>
+    </div>
+
+    <!-- 카드 영역 -->
+<div class="container my-5">
+    <div class="row g-4">
+
+        <!-- 카드 1 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
+                    class="card-img-top"
+                    alt="자연풍경 사진"
+                    style="height: 250px; object-fit: cover;">
+
+                <div class="card-body">
+                    <h5 class="card-title">자연풍경 사진</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">여행사진</h6>
+                    <p class="card-text">
+                        여행가서 찍은 풍경사진 입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 카드 2 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?q=80&w=1200&auto=format&fit=crop"
+                    class="card-img-top"
+                    alt="감성 바다 사진"
+                    style="height: 250px; object-fit: cover;">
+
+                <div class="card-body">
+                    <h5 class="card-title">감성 바다 사진</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">바다여행</h6>
+                    <p class="card-text">
+                        조용한 바다에서 촬영한 감성 사진입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 카드 3 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?q=80&w=1200&auto=format&fit=crop"
+                    class="card-img-top"
+                    alt="도시 야경 사진"
+                    style="height: 250px; object-fit: cover;">
+
+                <div class="card-body">
+                    <h5 class="card-title">도시 야경 사진</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">야경사진</h6>
+                    <p class="card-text">
+                        밤에 촬영한 도시의 감성적인 야경입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
